@@ -35,11 +35,13 @@ const projects = [
     live: "https://starlight-marquee.42web.io/starlightmarquee/",
   },
   {
-    title: "Personal Portfolio",
-    desc: "A responsive portfolio website showcasing my skills, projects, and development journey.",
-    tag: "React · Vite · CSS",
-    image: "/images/portfolio.png",
-  },
+  title: "Personal Portfolio",
+  desc: "A responsive portfolio website showcasing my skills, projects, and development journey.",
+  tag: "React · Vite · CSS",
+  image: "portfolio.png",
+  live: "https://malaika-portfolio-vercel.vercel.app/",
+  github: "https://github.com/malaikashafiq40-alt/malaika-portfolio",
+},
 ];
 
 const GITHUB = "https://github.com/malaikashafiq40-alt";
